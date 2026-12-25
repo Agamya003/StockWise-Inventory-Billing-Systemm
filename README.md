@@ -1,118 +1,72 @@
-# StockWise - Inventory and Billing Management System (C)
+# # StockWise – Inventory Management System
 
-StockWise is a beginner-friendly, menu-driven inventory and billing management program written in **C**. It is designed as a console application for practising fundamental C programming concepts through a small retail-shop scenario.
+StockWise is a simple, menu-driven Inventory and Billing Management System developed using **C programming**. This project is designed to manage products, maintain stock, and generate customer bills.
 
 ## Features
 
-- Add products with an automatically assigned product ID
+- Add new products
 - Display all products
-- Search for a product by ID
-- Update a product's price
-- Restock an existing product
-- Generate a customer bill with multiple product entries
-- Deduct sold quantities from available stock
-- Show low-stock alerts based on each product's reorder limit
-- Display a basic sales report for the current program session
-- Save and reload product information using a text file
+- Search products by ID
+- Update product prices
+- Restock products
+- Generate customer bills
+- Automatically update stock after sales
+- Low-stock alerts
+- Basic sales report
+- Save product data using file handling
 
-## Concepts used
+## Technologies Used
 
-- Variables and data types
-- Arrays and two-dimensional character arrays
-- Functions and function declarations
-- `if-else`, `switch`, `for`, and `while`
-- Basic input validation
-- File handling with `fopen`, `fscanf`, `fprintf`, and `fclose`
+- C Programming
+- Arrays
+- Functions
+- Loops and Conditional Statements
+- Switch Statements
+- File Handling
 
-This version intentionally uses simple C arrays and functions. It does **not** use structures, pointers written by the learner, dynamic memory allocation, or a database.
+## How to Run
 
-## Requirements
+**Compile the program:**
 
-- A C compiler, such as GCC
-- Windows, Linux, or macOS
+```bash
+gcc StockWise.c -o StockWise
+```
 
-## Compile and run
+**Run on Windows:**
 
-### Windows (PowerShell with GCC)
-
-Open the project folder in VS Code, then run:
-
-```powershell
-gcc -std=c99 -Wall -Wextra StockWise.c -o StockWise.exe
+```bash
 .\StockWise.exe
 ```
 
-### Linux or macOS
+**Run on Linux:**
 
 ```bash
-gcc -std=c99 -Wall -Wextra StockWise.c -o stockwise
-./stockwise
+./StockWise
 ```
 
-## How to use
-
-1. Run the program.
-2. Choose **1. Add Product** to add an item.
-3. Choose **2. Display Products** to view the inventory.
-4. Use the product ID for searching, changing prices, or restocking.
-5. Choose **6. Generate Customer Bill** to sell one or more products. Enter `0` as the product ID when finished.
-6. Choose **7. Low Stock Alert** to check products that need replenishment.
-7. Choose **0. Exit** to close the program.
-
-**Product-name limitation:** Product names must be a single word in this beginner version. For example, enter `USBMouse`, not `USB Mouse`.
-
-## Data storage
-
-The program creates `products.txt` in its working directory. It stores one product per line in this format:
-
-```text
-ID NAME PRICE STOCK LOW_STOCK_LIMIT
-```
-
-Product data is loaded when the application starts and saved after product or stock changes. Do not delete `products.txt` if you want to keep your saved inventory.
-
-A sample file is provided as `products.example.txt`. To try the sample inventory, copy it to `products.txt` before running the program.
-
-## Current limitations
-
-This is an educational project, not production-ready retail software.
-
-- Product names cannot contain spaces.
-- The inventory is limited to 100 products.
-- Prices and bill totals use `float`, which can produce rounding errors in financial calculations.
-- The sales report counts bills and revenue only during the current run. Sales history is not saved between runs.
-- The bill is displayed in the terminal; it is not exported as a separate invoice file.
-- The program is intended for one user and does not include login or multi-user access.
-
-## Possible future improvements
-
-- Allow product names containing spaces
-- Add a delete-product option
-- Save sales history to a separate file
-- Make sales reports persistent across program runs
-- Use integer paise for accurate currency calculations
-- Add discounts and tax calculations
-- Add a graphical user interface
-- Add automated tests
-
-## Repository structure
+## Project Structure
 
 ```text
 StockWise/
+│
 ├── StockWise.c
 ├── README.md
-├── products.example.txt
-├── .gitignore
-└── LICENSE
+├── LICENSE
+└── products.txt
 ```
+
+`products.txt` is created automatically when the program saves product information.
+
+## Learning Purpose
+
+This project helped me practise basic C programming concepts and understand how to develop a menu-driven application using functions, arrays, loops, and file handling.
 
 ## Author
 
-**Your Name**  
-GitHub: [Your GitHub profile](https://github.com/your-username)
+**Agamya003**
 
-Replace the author name and profile link with your own details before publishing.
+GitHub: https://github.com/Agamya003
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file.
+This project is licensed under the MIT License.
